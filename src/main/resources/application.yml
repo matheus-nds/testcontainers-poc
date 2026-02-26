@@ -1,0 +1,14 @@
+spring:
+  datasource:
+    hikari:
+      initialization-fail-timeout: 60000
+  jpa:
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    hibernate:
+      ddl-auto: create
+
+aws:
+  endpoint-url: http://localhost:4566
+  region: us-east-1
+  access-key-id: test
+  secret-access-key: test
